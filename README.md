@@ -1,0 +1,1 @@
+This is an automation software to configure several switches. Use the excel file to put the IP address, hostname and the credencials. Use the TXT file to put the intent configuration. The A.I can build commands to implement your intent. 
